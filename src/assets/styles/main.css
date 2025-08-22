@@ -1,0 +1,246 @@
+@font-face {
+  font-family: 'DollopSerif';
+  src: url('../fonts/DollopSerif-Condensed.otf');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'DollopSerif';
+  src: url('../fonts/DollopSerif-Expanded.otf');
+  font-weight: bold;
+  font-style: normal;
+}
+
+* {
+  font-family: 'DollopSerif';
+}
+
+.color-blue-1 {
+  color: #074b75;
+}
+
+.color-blue-2 {
+  color: #102642;
+}
+
+.navbar {
+  background: #facc1f;
+  box-shadow: 2px 3px 4px rgba(0, 0, 0, .4);
+}
+
+.navbar .nav-link {
+  color: #074c79;
+  font-weight: bold;
+  padding-top: 1.3rem;
+  padding-bottom: 1.3rem;
+  display: block;
+  text-transform: uppercase;
+}
+
+.navbar .nav-link.participate {
+  color: #facc1f;
+  background: #074c79;
+}
+
+.banner {
+  margin-top: 55px;
+  display: flex;
+  justify-content: center;
+  background-image: url(../images/home/bg-home-mob.webp);
+  min-height: 480px;
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.banner img {
+  width: 80%;
+  object-fit: contain;
+}
+
+.primary-button {
+  background: #facc1f;
+  color: #0a4a7a;
+  font-weight: bold;
+  border: none;
+  border-radius: 100px;
+  padding: 1em 2em;
+  box-shadow: 3px 5px 3px rgba(0, 0, 0, .4);
+  ;
+  text-transform: uppercase;
+}
+
+.participate {
+  padding: 2em;
+}
+
+.participate h2 {
+  margin: 0;
+  font-weight: bold;
+  font-size: 38px;
+  text-align: center;
+}
+
+#premios {
+  background-image: url(../images/premios/bg-premios-mob.webp);
+  background-size: 100%;
+  background-position: top;
+  padding: 2.5em 0;
+  position: relative;
+  background-color: #122641;
+  background-repeat: no-repeat;
+}
+
+#premios::before {
+  display: none;
+}
+
+#premios .premios-title-mob {
+  display: block;
+}
+
+#premios .premios-title-desk {
+  display: none;
+}
+
+#premios img {
+  width: 100%;
+}
+
+#premios .premio-4::after {
+  display: none;
+}
+
+#comoJogar .box-bg-yellow {
+  background: #facd00;
+  padding: 1em 1.5em;
+  border-radius: 15px;
+}
+
+#comoJogar .box-bg-yellow .row {
+  border: 2px solid #0b4876;
+  border-radius: 15px;
+  padding: 2em;
+}
+
+#comoJogar .box-texto-mobile {
+  display: block;
+}
+
+#comoJogar .box-texto-desktop {
+  display: none;
+}
+
+.garant-content {
+  display: flex;
+  align-items: center;
+}
+
+.garant-content h2 {
+  margin: 0;
+  font-weight: bold;
+  font-size: 38px;
+  text-align: center;
+  color: #064975;
+}
+
+.garant-content::before,
+.garant-content::after {
+  content: url(../images/como-participar/maionese.webp);
+}
+
+footer {
+  background: #074a75;
+  padding: 1em 0;
+}
+
+footer .header-image::before,
+footer .header-image::after {
+  content: '';
+  width: 100%;
+  height: 2px;
+  background: #fff;
+}
+
+footer .content {
+  width: 100%;
+  max-width: 300px;
+  margin: 0 auto;
+}
+
+footer .content a {
+  color: #fff;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-size: 18px;
+}
+
+footer p {
+  font-size: 12px;
+  font-family: Arial, Helvetica, sans-serif !important;
+  font-weight: 400;
+  margin-bottom: 0;
+}
+
+@media screen and (min-width: 768px) {
+  .banner {
+    margin-top: 65px;
+    min-height: 600px;
+    background-image: url(../images/home/bg-home.webp);
+    background-size: cover;
+  }
+
+  .banner img {
+    width: inherit;
+    object-fit: contain;
+  }
+
+  .participate {
+    padding: 2em;
+  }
+
+  .participate h2 {
+    margin: 0;
+    font-weight: bold;
+    font-size: 38px;
+    text-align: center;
+  }
+
+  #premios {
+    background-image: url(../images/premios/bg-premios.webp);
+  }
+
+  #premios .premios-title-mob {
+    display: none;
+  }
+
+  #premios .premios-title-desk {
+    display: block;
+  }
+
+  #premios::before {
+    content: url(../images/premios/premios-balao-1.webp);
+    position: absolute;
+    left: 0;
+    top: -118px;
+    width: 120px;
+    display: block;
+  }
+
+  #premios .premio-4::after {
+    content: url(../images/premios/premios-balao-2.webp);
+    position: absolute;
+    right: -50px;
+    bottom: -120px;
+    display: block;
+  }
+
+  #comoJogar .box-texto-mobile {
+    display: none;
+  }
+
+  #comoJogar .box-texto-desktop {
+    display: block;
+  }
+}
