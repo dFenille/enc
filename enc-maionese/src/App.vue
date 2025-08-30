@@ -1,6 +1,16 @@
-<script setup></script>
+<script>
+  import Header from './components/shared/Header.vue';
+
+  export default{
+    name: 'App',
+    components: {
+      Header
+    }
+  }
+</script>
 
 <template>
+  <Header/>
   <h1>You did it!</h1>
   <p>
     Visit <a href="https://vuejs.org/" target="_blank" rel="noopener">vuejs.org</a> to read the
