@@ -1,21 +1,19 @@
 <script>
   import Header from './components/shared/Header.vue';
+  import Hero from './components/home/Hero.vue';
 
   export default{
     name: 'App',
     components: {
-      Header
+      Header,
+      Hero
     }
   }
 </script>
 
 <template>
   <Header/>
-  <h1>You did it!</h1>
-  <p>
-    Visit <a href="https://vuejs.org/" target="_blank" rel="noopener">vuejs.org</a> to read the
-    documentation
-  </p>
+  <Hero/>
 </template>
 
 <style scoped></style>
