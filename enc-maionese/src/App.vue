@@ -2,13 +2,15 @@
   import Header from './components/shared/Header.vue';
   import Hero from './components/home/Hero.vue';
   import Prizes from './components/home/Prizes.vue';
+import Steps from './components/home/Steps.vue';
 
   export default{
     name: 'App',
     components: {
       Header,
       Hero,
-      Prizes
+      Prizes,
+      Steps
     }
   }
 </script>
@@ -17,6 +19,7 @@
   <Header/>
   <Hero/>
   <Prizes/>
+  <Steps/>
 </template>
 
 <style scoped></style>

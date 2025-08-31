@@ -1,0 +1,39 @@
+<template>
+    <section class="relative bg-primary-darker px-8 lg:px-4 pt-14 text-center">
+        <div class="steps-title inline-flex">
+            <h2 class="sr-only">
+                Como jogar
+            </h2>
+            <picture>
+                <img class="-mt-32" src="/assets/images/home/steps/steps-title.webp" alt="Os prêmios são distribuídos conforme a classificação no ranking">
+            </picture>
+        </div>
+        <div class="steps-description bg-secondary max-w-xl lg:max-w-6xl mx-auto px-0 py-2 rounded-4xl">
+            <div class="flex flex-wrap justify-around mx-4 my-6 px-2 py-6 border-primary border-4 rounded-4xl">
+                <div class="steps-description step my-4">
+                    <picture>
+                        <img src="/assets/images/home/steps/steps-description-01.webp" alt="Acesse Hellmann's Loot Irresistível com o código 3860-0142-3072 no campo de busca do Fortnite">
+                    </picture>                
+                </div>
+                <div class="steps-description step my-4">
+                    <picture>
+                        <img src="/assets/images/home/steps/steps-description-02.webp" alt="Jogue e receba seu código exclusivo para cadastro ao final da sua gameplay">
+                    </picture>
+                </div>
+                <div class="steps-description step my-4">
+                    <a href="" target="_blank">
+                        <picture>
+                            <img src="/assets/images/home/steps/steps-description-03.webp" alt="Inscreva-se aqui fornecendo seus dados pessoais e o código recebido">
+                        </picture>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="steps-additional-info inline-flex py-12">
+            <picture>
+                <source media="(min-width: 1024px)" srcset="/assets/images/home/steps/steps-additional.webp">
+                <img src="/assets/images/home/steps/steps-additional-mob.webp" alt="Você pode se desafiar quantas vezes quiser! Cada nova participação requer um novo código de performance obtido ao jogar novamente. Os pontos são armazenados em sua conta e formam um ranking. Apenas a maior pontuação obtida será considerada. Só é possível cadastrar novos códigos até o dia 25/11.">
+            </picture>
+        </div>
+    </section>
+</template>
