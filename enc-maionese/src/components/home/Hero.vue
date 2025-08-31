@@ -16,7 +16,7 @@
     <section id="post-hero" class="font-expanded text-center text-2xl lg:text-3xl text-primary my-10 mx-4 md:mx-0">
         <p>Participe do <strong>Desafio Hellman's Loot Irresistível</strong><br/> e concorra a prêmios especiais</p>
         <div class="mt-8">
-            <a class="btn-primary" href="">Participe</a>
+            <a class="btn-primary transition-colors" href="">Participe</a>
         </div>
     </section>
 </template>
