@@ -1,7 +1,12 @@
 <template>
     <div class="min-h-[64px]"></div>
     <nav class="fixed top-0 left-0 w-full bg-secondary shadow-md z-50 text-end lg:text-center">
-        <div class="px-4">
+        <div class="flex lg:hidden justify-between items-center px-4">
+            <div class="logo max-w-22">
+                <picture>
+                    <img src="/assets/images/shared/logo.png" alt="">
+                </picture>
+            </div>
             <button 
             class="lg:hidden text-blue-900 focus:outline-none py-5"
             @click="isOpen = !isOpen"
@@ -33,14 +38,14 @@
         <transition name="fade">
             <div v-if="isOpen" class="lg:hidden bg-secondary border-t border-secondary font-expanded uppercase">
                 <ul class="flex flex-col font-bold text-primary text-center">
-                <li v-for="(link, i) in links" :key="i" class="py-4 border-b border-secondary">
+                <li v-for="(link, i) in links" :key="i" class="px-6 py-3 border-b border-secondary">
                     <a :href="link.href" @click="closeMenu" class="hover:underline">
                     {{ link.name }}
                     </a>
                 </li>
                 <li>
                     <a href="#"
-                    class="w-full bg-primary hover:bg-secondary text-secondary px-6 py-5 inline-block transition">
+                    class="w-full bg-primary hover:bg-secondary text-secondary px-6 py-3 inline-block transition">
                         Participe
                     </a>
                 </li>
