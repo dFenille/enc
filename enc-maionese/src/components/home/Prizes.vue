@@ -1,5 +1,5 @@
 <template>
-    <section id="premios" class="scroll-mt-12 relative min-h-[612px] lg:min-h-[1200px] bg-[url('/assets/images/home/prizes/prizes-bg-mob.webp')] lg:bg-[url('/assets/images/home/prizes/prizes-bg.webp')] bg-position-[top_center] bg-[#112641] bg-contain lg:bg-cover bg-no-repeat text-center px-8 lg:px-4 py-20 lg:py-8">
+    <section id="premios" class="scroll-mt-12 relative min-h-[612px] lg:min-h-[1200px] bg-[url('/assets/images/home/prizes/prizes-bg-mob.webp')] lg:bg-[url('/assets/images/home/prizes/prizes-bg.webp')] bg-position-[top_center] bg-primary-darker bg-contain lg:bg-cover bg-no-repeat text-center px-8 lg:px-4 py-20 lg:py-8">
         <div class="hidden lg:block balloon absolute -top-35 left-0">
             <picture>
                 <img src="/assets/images/home/prizes/prizes-balloon-01.webp" alt="">

@@ -21,10 +21,12 @@
 
 <template>
   <Header/>
-  <Hero/>
-  <Prizes/>
-  <Steps/>
-  <BuyBanner/>
+    <main>
+      <Hero/>
+      <Prizes/>
+      <Steps/>
+      <BuyBanner/>
+    </main>
   <Footer/>
 </template>
 
