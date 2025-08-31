@@ -5,8 +5,8 @@
 </script>
 
 <template>
-    <section id="hero" class="hero min-h-[447px] lg:min-h-[648px] bg-[url('/assets/images/home/hero/hero-bg-mob.webp')] lg:bg-[url('/assets/images/home/hero/hero-bg.webp')] bg-position-[top_center] bg-[#112641] bg-contain lg:bg-auto bg-no-repeat text-center">
-        <div class="hero-campaign-logo inline-flex max-w-[350px] lg:max-w-none pt-4 mx-4 lg:mx-0 lg:absolute top-10 left-[calc(50%-400px)]">
+    <section id="hero" class="hero relative min-h-[447px] lg:min-h-[648px] bg-[url('/assets/images/home/hero/hero-bg-mob.webp')] lg:bg-[url('/assets/images/home/hero/hero-bg.webp')] bg-position-[top_center] bg-[#112641] bg-contain lg:bg-auto bg-no-repeat text-center">
+        <div class="hero-campaign-logo inline-flex max-w-[350px] lg:max-w-none pt-4 lg:pt-0 mx-4 lg:mx-0 lg:absolute lg:top-10 left-[calc(50%-400px)]">
             <picture>
                 <img src="/assets/images/home/hero/hero-campaign-logo.webp" alt="Promoção Loot Irresistível Hellman's">
             </picture>
