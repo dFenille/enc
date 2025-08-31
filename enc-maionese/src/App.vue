@@ -3,6 +3,7 @@
   import Hero from './components/home/Hero.vue';
   import Prizes from './components/home/Prizes.vue';
 import Steps from './components/home/Steps.vue';
+import BuyBanner from './components/home/BuyBanner.vue';
 
   export default{
     name: 'App',
@@ -10,7 +11,8 @@ import Steps from './components/home/Steps.vue';
       Header,
       Hero,
       Prizes,
-      Steps
+      Steps,
+      BuyBanner
     }
   }
 </script>
@@ -20,6 +22,7 @@ import Steps from './components/home/Steps.vue';
   <Hero/>
   <Prizes/>
   <Steps/>
+  <BuyBanner/>
 </template>
 
 <style scoped></style>
