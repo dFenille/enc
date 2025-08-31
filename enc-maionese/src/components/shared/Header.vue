@@ -5,13 +5,14 @@
             <div class="flex lg:hidden justify-between items-center px-4">
                 <div class="logo max-w-22">
                     <picture>
-                        <img src="/assets/images/shared/logo.png" alt="">
+                        <img src="/assets/images/shared/logo.png" alt="Hellmann's">
                     </picture>
                 </div>
                 <button 
                 class="lg:hidden text-blue-900 focus:outline-none py-5"
                 @click="isOpen = !isOpen"
                 >
+                    <p class="sr-only">Alternar menu</p>
                     <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none"
                             viewBox="0 0 24 24" stroke="currentColor">
                         <path v-if="!isOpen" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
@@ -30,7 +31,7 @@
                 </li>
                 <li class="ml-6">
                     <a href="#"
-                    class="uppercase bg-primary hover:bg-primary-darker text-secondary px-6 py-5 block transition">
+                    class="uppercase bg-primary hover:bg-primary-darker text-secondary hover:underline px-6 py-5 block transition">
                         Participe
                     </a>
                 </li>
@@ -65,8 +66,8 @@ export default {
       isOpen: false,
       links: [
         { name: "HOME", href: "#" },
-        { name: "PRÊMIOS", href: "#" },
-        { name: "COMO PARTICIPAR", href: "#" },
+        { name: "PRÊMIOS", href: "#premios" },
+        { name: "COMO PARTICIPAR", href: "#como-participar" },
         { name: "RANKING", href: "#" },
       ]
     }

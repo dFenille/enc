@@ -9,12 +9,12 @@
         </div>
         <div class="links my-5">
             <ul class="inline-flex flex-wrap w-full justify-center items-center font-bold text-white text-2xl font-condensed uppercase">
-                <li class="mx-8 my-4 hover:opacity-75 transition-opacity">
+                <li class="mx-8 my-4 hover:opacity-75 transition-opacity hover:underline">
                     <a href="" target="_blank">
                         Dúvidas
                     </a>
                 </li>
-                <li class="mx-8 my-4 hover:opacity-75 transition-opacity">
+                <li class="mx-8 my-4 hover:opacity-75 transition-opacity hover:underline">
                     <a href="" target="_blank">
                         Regulamento
                     </a>

@@ -1,5 +1,5 @@
 <template>
-    <section class="relative bg-primary-darker px-8 lg:px-4 pt-14 text-center">
+    <section id="como-participar" class="scroll-mt-34 relative bg-primary-darker px-8 lg:px-4 pt-14 text-center">
         <div class="steps-title inline-flex">
             <h2 class="sr-only">
                 Como jogar
