@@ -1,0 +1,46 @@
+<template>
+    <section class="relative min-h-[612px] lg:min-h-[1219px] bg-[url('/assets/images/home/prizes/prizes-bg-mob.webp')] lg:bg-[url('/assets/images/home/prizes/prizes-bg.webp')] bg-position-[top_center] bg-[#112641] bg-contain lg:bg-cover bg-no-repeat text-center px-4 py-8">
+        <div class="hidden lg:block balloon absolute -top-35 left-0">
+            <picture>
+                <img src="/assets/images/home/prizes/prizes-balloon-01.webp" alt="">
+            </picture>
+        </div>
+        <div class="hidden lg:block balloon absolute bottom-22 left-[calc(50%+520px)]">
+            <picture>
+                <img src="/assets/images/home/prizes/prizes-balloon-02.webp" alt="">
+            </picture>
+        </div>
+        <div class="prizes-title inline-flex">
+            <h2 class="sr-only">
+                Prêmios
+            </h2>
+            <picture>
+                <source media="(min-width: 1024px)" srcset="/assets/images/home/prizes/prizes-title.webp">
+                <source srcset="/assets/images/home/prizes/prizes-title-mob.webp">
+                <img src="/assets/images/home/prizes/prizes-title-mob.webp" alt="Os prêmios são distribuídos conforme a classificação no ranking">
+            </picture>
+        </div>
+        <div class="prizes-position flex flex-wrap justify-center max-w-7xl mx-auto">
+            <div class="prizes-position-image">
+                <picture>
+                    <img src="/assets/images/home/prizes/prizes-first.webp" alt="Primeiro lugar: um ano de clube Fortnite, kit exclusivo Hellmann's e Fúria e uma experiência Fúria em São Paulo, com acompanhante">
+                </picture>
+            </div>
+            <div class="prizes-position-image">
+                <picture>
+                    <img src="/assets/images/home/prizes/prizes-second.webp" alt="Segundo lugar: seis meses de clube Fortnite e kit exclusivo da Hellmann's e Fúria">
+                </picture>
+            </div>
+            <div class="prizes-position-image">
+                <picture>
+                    <img src="/assets/images/home/prizes/prizes-third.webp" alt="Terceiro lugar: três meses de clube Fortnite e kit exclusivo Hellmann's e Fúria">
+                </picture>
+            </div>
+            <div class="prizes-position-image">
+                <picture>
+                    <img src="/assets/images/home/prizes/prizes-fourth.webp" alt="Quarto ao décimo lugar: um mês de clube Fortnite e kit exclusivo Hellmann's e Fúria">
+                </picture>
+            </div>
+        </div>
+    </section>
+</template>
