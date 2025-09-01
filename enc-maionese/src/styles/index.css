@@ -1,0 +1,64 @@
+@import 'tailwindcss';
+
+@font-face {
+    font-family: 'Dollop Serif Condensed';
+    src: url('/assets/fonts/dollopserif/dollopserif-condensed-webfont.eot');
+    src: url('/assets/fonts/dollopserif/dollopserif-condensed-webfont.eot?#iefix') format('embedded-opentype'),
+    url('/assets/fonts/dollopserif/dollopserif-condensed-webfont.woff2') format('woff2'),
+    url('/assets/fonts/dollopserif/dollopserif-condensed-webfont.woff') format('woff'),
+    url('/assets/fonts/dollopserif/dollopserif-condensed-webfont.svg#dollop_serifcondensed') format('svg');
+    font-weight: normal;
+    font-style: normal;
+    
+}
+
+@font-face {
+    font-family: 'Dollop Serif Expanded';
+    src: url('/assets/fonts/dollopserif/dollopserif-expanded-webfont.eot');
+    src: url('/assets/fonts/dollopserif/dollopserif-expanded-webfont.eot?#iefix') format('embedded-opentype'),
+    url('/assets/fonts/dollopserif/dollopserif-expanded-webfont.woff2') format('woff2'),
+    url('/assets/fonts/dollopserif/dollopserif-expanded-webfont.woff') format('woff'),
+    url('/assets/fonts/dollopserif/dollopserif-expanded-webfont.svg#dollop_serifexpanded') format('svg');
+    font-weight: normal;
+    font-style: normal;
+    
+}
+
+@theme {
+    --font-condensed: "Dollop Serif Condensed", sans-serif; 
+    --font-expanded: "Dollop Serif Expanded", sans-serif; 
+    --color-primary: #074973;
+    --color-primary-darker: #14273E;
+    --color-secondary: #FACC1F;
+    --color-secondary-darker: #FAB01E;
+    --shadow-btn-primary: 5px 7px 10px rgba(0, 0, 0, 0.5); 
+}
+
+@layer components {
+    .btn-primary {
+        border-radius: calc(infinity * 1px);
+        background-color: var(--color-secondary);
+        padding-inline: --spacing(7);
+        padding-block: --spacing(3);
+        font-size: var(--text-2xl);
+        font-weight: var(--font-weight-semibold);
+        text-transform: uppercase;
+        color: var(--color-primary);
+        box-shadow: var(--shadow-btn-primary);
+        transition-behavior: allow-discrete;
+        &:hover {
+            @media (hover: hover) {
+                color: var(--color-secondary);
+                background-color: var(--color-primary);
+            }
+        }
+    }
+    
+    p{
+        text-transform: uppercase;
+    }
+    
+    strong{
+        color: var(--color-primary-darker);
+    }
+}
