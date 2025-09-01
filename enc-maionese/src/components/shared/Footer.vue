@@ -68,3 +68,9 @@ Participe de 11 a 25.11.24. Veja regulamento e Certificado de Autorização em l
         </div>
     </footer>
 </template>
+
+<script>
+    export default{
+        name: "Footer",
+    }
+</script>

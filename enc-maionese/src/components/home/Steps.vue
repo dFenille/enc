@@ -37,3 +37,63 @@
         </div>
     </section>
 </template>
+
+<script>
+import { gsap } from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+
+gsap.registerPlugin(ScrollTrigger);
+
+export default{
+    name: "Steps",
+    mounted() {
+        gsap.fromTo(
+        ".steps-title",
+        {   
+            opacity: 0,
+            y: -200
+        }, {
+            opacity: 1,
+            y: 0,
+            duration: 1,
+            scrollTrigger: {
+                trigger: ".steps-title",
+                start: "bottom 50%",
+            }            
+        }
+        )
+        gsap.fromTo(
+            ".steps-description",
+            {   
+                opacity: 0,
+                y: -200
+            }, {
+                opacity: 1,
+                y: 0,
+                duration: 1,
+                stagger: .5,
+                scrollTrigger: {
+                    trigger: ".steps-description",
+                    start: "bottom 90%",
+                }
+            }
+        )
+        gsap.fromTo(
+            ".steps-additional-info",
+            {   
+                opacity: 0,
+                y: -200
+            }, {
+                opacity: 1,
+                y: 0,
+                duration: 1,
+                stagger: .5,
+                scrollTrigger: {
+                    trigger: ".steps-additional-info",
+                    start: "bottom 90%",
+                }
+            }
+        )
+    },        
+}
+</script>
